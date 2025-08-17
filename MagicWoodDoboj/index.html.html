@@ -1,0 +1,280 @@
+
+<html lang="sr">
+<head>
+
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MagicWood Doboj</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="description" content="MagicWood Doboj - Obrada drveta CNC mašinama. Stolovi, pladnjevi, podmetači, zdjele." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#6b3e2e; /* smeđa boja */
+      --muted:#7b6f68;
+      --bg:#f3f0ec;
+      --card:#ffffff;
+      --radius:12px;
+	  font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#222;background-color: #EEE8D5;background-size:cover;background-attachment:fixed;}
+    a{color:inherit;text-decoration:none}
+    .topbar{background:#EEE8D5;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:58px;height:58px;border-radius:10px;background:linear-gradient(135deg,#e9e6e0,#d7d2ca);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-family:'Playfair Display'}
+    .site-title{font-weight:700}
+    .contact{font-size:14px;color:var(--muted)}
+    .nav{display:flex;gap:18px;align-items:center}
+    .nav a{padding:10px 14px;border-radius:8px}
+    .btn-primary{background:var(--accent);color:#EEE8D5;padding:10px 16px;border-radius:8px}
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:44px 6%;background:#EEE8D5}
+    .hero-left{max-width:640px}
+    .eyebrow{display:inline-block;background:#EEE8D5;border-left:6px solid var(--accent);padding:6px 12px;border-radius:6px;font-weight:700;color:var(--accent);margin-bottom:12px}
+    h1{font-family:'Playfair Display';font-size:48px;margin:0 0 12px;color:#333}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .hero-ctas{display:flex;gap:12px
+	.hero-right img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:44px 6%;align-items:center;background:#EEE8D5}
+    .about .card-img img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+    .about .copy h2{margin-top:0;color:#333}
+    .about .copy p{color:var(--muted);line-height:1.6}
+    .services{padding:36px 6%;background:#EEE8D5}
+    .services h2{text-align:center;color:#333}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+    .card{background:var(--card);padding:14px;border-radius:12px;text-align:center}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .card h3{margin:12px 0 6px;color:#333}
+    .card p{color:var(--muted);font-size:14px}
+    .card .more{display:inline-block;margin-top:10px;padding:8px 12px;background:var(--accent);color:#EEE8D5;border-radius:8px}
+    footer{background:#fff;padding:22px 6%;border-top:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+    footer .links{display:flex;gap:18px}
+    footer small{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-container"> <img src="img/logog.jpg" class="logo"> </div>
+      <div>
+	  <div class="site-title">MagicWood <small style="display:block; font-weight:500; color:var(--muted);">Doboj</small></div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="contact"><a href="https://www.instagram.com/magicwood_doboj/" target="_blank"><i class="fab fa-instagram"></i>Instagram </a> • &nbsp;<a href="https://www.facebook.com/profile.php?id=61575056699576&locale=sr_RS" target="_blank"><i class="fab fa-facebook"></i>Facebook</a> </div>
+      <nav class="nav">
+        <a href="#">Početna</a>
+        <a href="#about">O nama</a>
+        <a href="#services">Usluge</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="btn-primary" href="#contact">Zatražite ponudu</a>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-left">
+      <div class="eyebrow">MAGICWOOD DOBOJ</div>
+      <h1>Drvena elegancija CNC obrade</h1>
+      <p class="lead">Unikatni stolovi, pladnjevi, podmetači i zdjele od oraha, hrasta i bukve.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary">Kontaktirajte nas</a>
+        <a href="#services" style="padding:10px 14px;border-radius:8px;border:1px solid #ddd;background:#EEE8D5">Naše usluge</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="img/cnc2.jpg"  style="width:500px;" alt="CNC mašina obrađuje drvo">
+    </div>
+  </section>
+  <section id="about" class="about">
+  <div class="o-nama">
+  <style>
+ 
+  .o-nama {display:flex; align-items:flex-start; gap:24px;}
+  .o-nama .tekst {flex:1 1 55%;}
+
+  
+
+</style>
+
+<div class="section">
+  <div class="o-nama">
+    <div class="tekst">
+      <h2>O nama</h2>
+	 <p>MagicWood Doboj je specijalizovan za preciznu CNC obradu drveta, uključujući vrste poput oraha, hrasta i bukve. 
+	 Naša proizvodnja koristi savremene CNC mašine koje omogućavaju milimetarsku tačnost u rezanju, graviranju i oblikovanju. 
+	 Proces obrade obuhvata pripremu sirovine, optimizaciju dizajna, precizno rezanje, brušenje i završnu obradu. 
+	 Na ovaj način garantujemo dugotrajnost, estetsku vrijednost i funkcionalnost svakog proizvoda. 
+	 Bilo da se radi o stolovima, pladnjevima, podmetačima ili zdjelama, svaki komad prolazi strogu kontrolu kvaliteta.</p>
+	 <p>Naša radionica postoji iz želje da spojimo funkcionalnost i prirodnu ljepotu drveta. Ne radimo na količinu, već na kvalitet. 
+	Svaki komad koji izradimo nosi dio naše energije, znanja i poštovanja prema prirodi. 
+	Ako tražite nešto jedinstveno, dugotrajno i toplo – na pravom ste mestu.</p>
+  </div>
+    <div class="slika">
+      <img src="img/radionica.jpg" alt="Radionica" style="width:220px;">
+	  	   <img src="img/1.jpg" alt="Radionica" style="width:235px;">
+
+    </div>
+  </div>
+</div>
+ 
+
+
+  </div>
+  </section>
+  <section id="services" class="services">
+    <h2>Naše usluge</h2>
+    <div class="grid">
+      <article class="card">
+	     <h3>Imitacije drvenih greda za plafon</h3>
+		 <p>Dekorativne grede predstavljaju savršen način da prostoru date rustičan ili industrijski karakter, bez potrebe za konstrukcijskom intervencijom. Naše imitacije greda izrađene su od punog drveta ili drvene obloge, dizajnirane tako da vijerno oponašaju izgled masivnih nosećih greda. Lako se montiraju i dostupne su u više nijansi i dimenzija kako bi se savršeno uklopile u vaš enterijer.</p>
+		 <img src="img/imitacija.jpg" style="width:355px;">
+	  <img src="img/greda.jpg" style="width:297px;">
+	  <img src="img/greda1.jpg" style="width:272px;">
+	   <img src="img/2.jpg" style="width:250px;">
+	 
+	  
+	  <h3>Gazišta, stepenice i rukohvati</h3>
+	  <p>Specijalizovani smo za izradu gazišta, stepenica i rukohvata od punog drveta – hrast, jasen i bukva su najčešći izbor zbog svoje otpornosti i izuzetne estetike. Svaka stepenica je precizno obrađena, prilagođena prostoru i montaži, sa fokusom na sigurnost, dugotrajnost i izgled. Rukohvati dolaze u više profila i mogu se uklopiti u klasične i moderne enterijere.</p>
+	  		 <img src="img/stepenice.jpg" style="width:385px;">  
+	  <img src="img/rukohvat.jpg" style="width:258px;">
+	  <img src="img/12.jpg" style="width:317px;">
+	  <img src="img/14.jpg" style="width:290px;">
+	  <h3>Ukrasne letvice od drveta</h3>
+	  <p>Ukrasne letvice od punog drveta daju prostoru završni dodir topline i elegancije. Izrađujemo ih po mjeri od hrasta, jasena, bukve ili oraha, sa mogućnošću izbora profila, završne obrade i tona drveta. Idealne su za oblaganje zidova, a njihova prirodna tekstura doprinosi luksuznom i prirodnom izgledu enterijera.
+	  </p>
+	  <img src="img/tv.jpg" style="width:390px;"  alt="Stolovi">
+	  <img src="img/letvica.jpg" style="width:260px;">
+	  <img src="img/13.jpg" style="width:219px;">
+	  <img src="img/doboj.jpg" style="width:293px;">
+	   <h3>Stolovi od punog drveta</h3>
+        <p>
+		Naši stolovi izrađeni su isključivo od punog drveta – hrasta, oraha, jasena i bukve, pažljivo biranih zbog svoje trajnosti, ljepote i karaktera. Svaki komad je ručno obrađen sa pažnjom prema detaljima, kombinujući tradicionalno stolarsko umijeće sa savremenim dizajnom. Bilo da želite masivan trpezarijski sto, elegantan radni sto ili rustičnu varijantu za vikendicu, svaki naš sto je unikatan, kao i prostor u kojem će stajati.<p>
+      <img src="img/sto.jpg" style="width:390px;"  style="high=250px" alt="Stolovi">
+	  <img src="img/barski.jpg" style="width:235px;">
+	  <img src="img/mali sto.jpg" style="width:280px;">
+	  <img src="img/stol1.jpg" style="width:245px;">                 
+       
+      </article>
+      <article class="card">
+	  <h3>Daske</h3>
+	  <p>Naše daske za mezu i pladnjevi za serviranje izrađuju se ručno, isključivo od punog drveta – orah, hrast, jasen, bukva i trešnja. Svaka daska je unikatna, sa pažljivo obrađenim ivicama, prirodnom strukturom drveta i zaštitom koja je bezbedna za kontakt s hranom.</p>
+        <img src="img/pladanj.jpg" alt="Pladnjevi" style="width:250px;"  >
+		<img src="img/ogi.jpg" alt="Pladnjevi" style="width:320px;"  >
+		<img src="img/pladanj1.jpg" alt="Pladnjevi" style="width:212px;"  >
+		<img src="img/goran.jpg" alt="Pladnjevi" style="width:315px;"  >
+		</div>
+		 <p>Praktični i elegantni  podmetači i zdjele.</p>
+		<img src="img/zdjela.jpg" style="width:250px;">
+		<img src="img/podmetac.jpg" style="width:255px;">
+		<img src="img/pepeljara.jpg" style="width:187px;">
+			<img src="img/7.jpg" style="width:170px;">
+				<img src="rakija.jpg" style="width:303px;">
+
+     <!-- Sekcija zadovoljnih kupaca -->
+	 <section style="display:flex; ; gap:20px; padding:20px; background-color:#EEE8D5;">
+    <div style="flex:1;">
+        <h2 style="color:#5a3e2b;">Jedni od naših mnogih zadovoljnih kupaca</h2>
+        <p>
+            Naša najveća nagrada su zadovoljni kupci. Svaki komad drveta koji obradimo nosi dio naše strasti, a osmijeh kupca potvrda je da smo na pravom putu. Ponosni smo na povjerenje koje nam ukazuju, i trudimo se da svaki naredni projekat bude još bolji i posebniji.
+			Trudimo se da svaki naredni projekat bude još bolji i posebniji. Svaki naš rad je priča za sebe.Od prvog reza do završne obrade, vodimo računa o svakom detalju. Upravo zahvaljujući iskrenim preporukama i povratnim utiscima naših kupaca, rastemo i razvijamo se svakoga dana.
+        </p>
+    </div>
+    <div style="flex:1; text-align:right;">
+        <img src="img/kupac.jpg" alt="Zadovoljni kupac" style="max-width:250px; border-radius:10px;">
+		 <img src="img/kupac1.jpg" alt="Zadovoljni kupac" style="max-width:248px; border-radius:10px;">
+    </div>
+</section>
+
+
+</style>
+	
+    <hr class="linija">
+   <section id="kontakt" style="font-family: Arial, sans-serif; padding: 40px;">
+    <h2 style="font-weight: normal;">Kontaktirajte nas za vaš novi projekat</h2>
+    <hr style="width: 50px; height: 3px; background-color: #8B0000; border: none; margin-top: 5px; margin-bottom: 20px;">
+
+    <div style="display: flex; gap: 40px; align-items: flex-start;">
+        
+        <!-- Forma -->
+        <form style="flex: 2; display: flex; flex-direction: column;">
+            <label style="margin-top: 10px; font-weight: bold;">Ime *</label>
+            <input type="text" name="ime" placeholder="Upišite ime" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 2px;">
+
+            <label style="margin-top: 10px; font-weight: bold;">Email *</label>
+            <input type="email" name="email" placeholder="Upišite email" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 2px;">
+
+            <label style="margin-top: 10px; font-weight: bold;">Predmet *</label>
+            <input type="text" name="predmet" placeholder="Upišite naslov" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 2px;">
+
+            <label style="margin-top: 10px; font-weight: bold;">Telefon</label>
+            <input type="text" name="telefon" placeholder="Upišite broj telefona" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 2px;">
+
+            <label style="margin-top: 10px; font-weight: bold;">Poruka</label>
+            <textarea name="poruka" placeholder="Upišite poruku" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 2px; min-height: 120px; resize: vertical;"></textarea>
+
+            <div style="display: flex; gap: 10px; margin-top: 15px;">
+                <button type="submit" style="background-color: #8B0000; color: white; border: none; padding: 10px 20px; cursor: pointer;">Pošaljite poruku</button>
+                <button type="reset" style="background-color: white; color: black; border: 1px solid #ccc; padding: 10px 20px; cursor: pointer;">Isprazni sva polja</button>
+            </div>
+        </form>
+
+        <!-- Kontakt info -->
+        <div style="flex: 1; background-color: #fff; padding: 15px; border: 1px solid #ddd; display: flex; flex-direction: column; gap: 30px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 24px;">📞</span>
+                <div>
+                    <strong>Pozovite nas</strong>
+                    <p style="margin: 0;">Telefon: +387 66 430 399</p>
+                </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 24px;">✉️</span>
+                <div>
+                    <strong>Email</strong>
+                    <p style="margin: 0;">darkomitrovic2003@gmail.com</p>
+                </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="font-size: 24px;">📍</span>
+                <div>
+                    <strong>Lokacija</strong>
+                    <p style="margin: 0;">Doboj, BiH</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+	
+</section>
+      </article>
+    </div>
+  </section>
+  <footer>
+    <div>
+      <strong>MagicWood Doboj</strong><br>
+      <small>📍 Doboj, BiH &nbsp; • &nbsp; 📞 +387 66 430 399 &nbsp; • &nbsp;darkomitrovic2003@gmail.com </small>
+    </div>
+    <div class="links">
+      <meta charset="UTF-8">
+    <title>instagram</title>
+</head>
+<body>
+ 
+
+   
+    <a href="https://www.instagram.com/magicwood_doboj/">Instagram</a>
+	   <meta charset="UTF-8">
+    <title>Facebook</title>
+</head>
+<body>
+ 
+
+   
+    <a href="https://www.facebook.com/profile.php?id=61575056699576&locale=sr_RS">Facebook</a>
+    </div>
+  </footer>
+</body>
+</html>
